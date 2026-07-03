@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vastraa — India's Fashion Destination</title>
+  <link rel="stylesheet" href="bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Top Bar -->
+<div class="top-bar">
+  🎉 FREE DELIVERY on orders above ₹199 &nbsp;|&nbsp; Use code <strong>VASTRAA50</strong> for 50% off your first order &nbsp;|&nbsp; 🚚 Easy 7-day returns
+</div>
+
+<!-- Navbar -->
+<nav class="vastraa-navbar">
+  <div class="container-fluid px-4">
+    <div class="d-flex align-items-center w-100 gap-3">
+      <a href="index.html" class="navbar-logo">Vastraa<span>™</span></a>
+
+      <div class="nav-search-wrap">
+        <div class="nav-search">
+          <input type="text" placeholder="Search for sarees, kurtis, dresses...">
+          <button>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:18px;height:18px;"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="d-flex align-items-center gap-1 ms-auto">
+        <a href="login.html" class="nav-icon-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <span>Profile</span>
+        </a>
+        <a href="cart.html" class="nav-icon-btn" style="position:relative;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span>Cart</span>
+          <span class="nav-badge">3</span>
+        </a>
+        <a href="shop.html" class="nav-icon-btn d-none d-md-flex">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span>Wishlist</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Category Nav -->
+<div class="category-nav">
+  <div class="container-fluid px-4">
+    <a href="shop.html" class="active">All</a>
+    <a href="shop.html">Women Ethnic</a>
+    <a href="shop.html">Men's Wear</a>
+    <a href="shop.html">Sarees</a>
+    <a href="shop.html">Kurtis</a>
+    <a href="shop.html">Dresses</a>
+    <a href="shop.html">Lehengas</a>
+    <a href="shop.html">Tops</a>
+    <a href="shop.html">Bottoms</a>
+    <a href="shop.html">Kids Wear</a>
+    <a href="shop.html">Accessories</a>
+    <a href="shop.html">Beauty</a>
+    <a href="shop.html">Home Decor</a>
+  </div>
+</div>
+
+<!-- Hero -->
+<section class="hero-section">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6 hero-content mb-5 mb-lg-0">
+        <div class="hero-badge-pill">
+          <span>✨</span> New Season Collection 2025
+        </div>
+        <p class="hero-eyebrow">Biggest Fashion Sale of the Year</p>
+        <h1 class="hero-title">
+          Style That <span class="accent">Speaks</span><br>
+          Price That Pleases
+        </h1>
+        <p class="hero-sub">Discover 50,000+ styles across ethnic, western & fusion wear. Starting just ₹199.</p>
+        <div class="d-flex flex-wrap gap-3">
+          <a href="shop.html" class="hero-cta">
+            Shop Now
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:18px;height:18px;"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="shop.html" class="hero-cta-secondary">Browse Deals</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="hero-stat-num">50K+</div>
+            <div class="hero-stat-label">Products</div>
+          </div>
+          <div>
+            <div class="hero-stat-num">4.8★</div>
+            <div class="hero-stat-label">Rating</div>
+          </div>
+          <div>
+            <div class="hero-stat-num">2M+</div>
+            <div class="hero-stat-label">Happy Customers</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="hero-floating-cards">
+          <!-- Card 1 -->
+          <div class="hero-product-card">
+            <div style="background:linear-gradient(135deg,#F0C4D4,#E8A0B8);border-radius:12px;height:120px;display:flex;align-items:center;justify-content:center;font-size:3rem;margin-bottom:8px;">🥻</div>
+            <div class="name">Banarasi Silk Saree</div>
+            <div class="price">₹899</div>
+            <div style="font-size:.7rem;color:rgba(255,255,255,.6);text-decoration:line-through;">₹2499</div>
+          </div>
+          <!-- Card 2 -->
+          <div class="hero-product-card" style="margin-top:24px;">
+            <div style="background:linear-gradient(135deg,#C4D4F0,#A0B8E8);border-radius:12px;height:120px;display:flex;align-items:center;justify-content:center;font-size:3rem;margin-bottom:8px;">👗</div>
+            <div class="name">Anarkali Kurti Set</div>
+            <div class="price">₹449</div>
+            <div style="font-size:.7rem;color:rgba(255,255,255,.6);text-decoration:line-through;">₹1299</div>
+          </div>
+          <!-- Card 3 -->
+          <div class="hero-product-card">
+            <div style="background:linear-gradient(135deg,#D4F0C4,#B8E8A0);border-radius:12px;height:120px;display:flex;align-items:center;justify-content:center;font-size:3rem;margin-bottom:8px;">👔</div>
+            <div class="name">Men's Kurta Pajama</div>
+            <div class="price">₹599</div>
+            <div style="font-size:.7rem;color:rgba(255,255,255,.6);text-decoration:line-through;">₹1599</div>
+          </div>
+          <!-- Card 4 -->
+          <div class="hero-product-card" style="margin-top:24px;">
+            <div style="background:linear-gradient(135deg,#F0E4C4,#E8D0A0);border-radius:12px;height:120px;display:flex;align-items:center;justify-content:center;font-size:3rem;margin-bottom:8px;">👘</div>
+            <div class="name">Designer Lehenga</div>
+            <div class="price">₹1299</div>
+            <div style="font-size:.7rem;color:rgba(255,255,255,.6);text-decoration:line-through;">₹3999</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Trust Badges -->
+<section class="section-pad-sm" style="background:var(--white);">
+  <div class="container">
+    <div class="row g-3">
+      <div class="col-6 col-md-3">
+        <div class="trust-badge">
+          <div class="trust-icon">🚚</div>
+          <div>
+            <div class="trust-title">Free Delivery</div>
+            <div class="trust-sub">Orders above ₹199</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="trust-badge">
+          <div class="trust-icon">↩️</div>
+          <div>
+            <div class="trust-title">Easy Returns</div>
+            <div class="trust-sub">7-day hassle-free</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="trust-badge">
+          <div class="trust-icon">🔒</div>
+          <div>
+            <div class="trust-title">100% Secure</div>
+            <div class="trust-sub">Safe payments</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="trust-badge">
+          <div class="trust-icon">⭐</div>
+          <div>
+            <div class="trust-title">Top Brands</div>
+            <div class="trust-sub">500+ verified sellers</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Category Strip -->
+<section class="cat-strip">
+  <div class="container">
+    <div class="text-center mb-4">
+      <p class="section-eyebrow">Browse by Category</p>
+      <h2 class="section-title centered">What Are You Looking For?</h2>
+    </div>
+    <div class="row g-3 justify-content-center">
+      <div class="col-4 col-sm-3 col-md-2 col-lg-auto">
+        <a href="shop.html" class="cat-item">
+          <div class="cat-icon" style="background:linear-gradient(135deg,#FFD6E0,#FFB3C1);">🥻</div>
+          <span class="cat-label">Sarees</span>
+        </a>
+      </div>
+      <div class="col-4 col-sm-3 col-md-2 col-lg-auto">
+        <a href="shop.html" class="cat-item">
+          <div class="cat-icon" style="background:linear-gradient(135deg,#D6E0FF,#B3C1FF);">👗</div>
+          <span class="cat-label">Kurtis</span>
+        </a>
+      </div>
+      <div class="col-4 col-sm-3 col-md-2 col-lg-auto">
+        <a href="shop.html" class="cat-item">
+          <div class="cat-icon" style="background:linear-gradient(135deg,#FFE8CC,#FFD199);">👘</div>
+          <span class="cat-label">Lehengas</span>
+        </a>
+      </div>
+      <div class="col-4 col-sm-3 col-md-2 col-lg-auto">
+        <a href="shop.html" class="cat-item">
+          <div class="cat-icon" style="background:linear-gradient(135deg,#D6FFE0,#B3FFB1);">👔</div>
+          <span class="cat-label">Men's Kurta</span>
+        </a>
+      </div>
+      <div class="col-4 col-sm-3 col-md-2 col-lg-auto">
+        <a href="shop.html" class="cat-item">
+          <div class="cat-icon" style="background:linear-gradient(135deg,#FFD6F9,#FFB3F6);">👚</div>
+          <span class="cat-label">Tops</span>
+        </a>
+      </div>
+      <div class="col-4 col-sm-3 col-md-2 col-lg-auto">
+        <a href="shop.html" class="cat-item">
+          <div class="cat-icon" style="background:linear-gradient(135deg,#D6F9FF,#B3F0FF);">👖</div>
+          <span class="cat-label">Bottoms</span>
+        </a>
+      </div>
+      <div class="col-4 col-sm-3 col-md-2 col-lg-auto">
+        <a href="shop.html" class="cat-item">
+          <div class="cat-icon" style="background:linear-gradient(135deg,#FFFBD6,#FFF4B3);">👶</div>
+          <span class="cat-label">Kids</span>
+        </a>
+      </div>
+      <div class="col-4 col-sm-3 col-md-2 col-lg-auto">
+        <a href="shop.html" class="cat-item">
+          <div class="cat-icon" style="background:linear-gradient(135deg,#F9D6FF,#F0B3FF);">💍</div>
+          <span class="cat-label">Jewellery</span>
+        </a>
+      </div>
+      <div class="col-4 col-sm-3 col-md-2 col-lg-auto">
+        <a href="shop.html" class="cat-item">
+          <div class="cat-icon" style="background:linear-gradient(135deg,#FFD6D6,#FFB3B3);">👜</div>
+          <span class="cat-label">Bags</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Trending Products -->
+<section class="section-pad" style="background:var(--cream);">
+  <div class="container">
+    <div class="d-flex align-items-end justify-content-between mb-4">
+      <div>
+        <p class="section-eyebrow">🔥 Hot Right Now</p>
+        <h2 class="section-title mb-0">Trending Products</h2>
+      </div>
+      <a href="shop.html" class="btn-outline-vastraa btn-sm">View All</a>
+    </div>
+    <div class="row g-3">
+      <!-- Product 1 -->
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="product.html" style="text-decoration:none;">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <div style="width:100%;height:100%;background:linear-gradient(135deg,#F9E4EE,#F0C4D8);display:flex;align-items:center;justify-content:center;font-size:5rem;">🥻</div>
+              <span class="product-badge">65% OFF</span>
+              <button class="product-wishlist">♡</button>
+            </div>
+            <div class="product-info">
+              <div class="product-brand">Silkara</div>
+              <div class="product-name">Pure Banarasi Silk Saree with Golden Zari Border</div>
+              <div class="product-rating">
+                <span class="star-fill">★★★★★</span>
+                <span class="rating-count">(2,847)</span>
+              </div>
+              <div class="product-price-row">
+                <span class="product-price">₹899</span>
+                <span class="product-price-og">₹2,599</span>
+                <span class="product-discount">65% off</span>
+              </div>
+              <div class="free-delivery">✓ Free Delivery</div>
+            </div>
+          </div>
+        </a>
+      </div>
+      <!-- Product 2 -->
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="product.html" style="text-decoration:none;">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <div style="width:100%;height:100%;background:linear-gradient(135deg,#E4EEF9,#C4D8F0);display:flex;align-items:center;justify-content:center;font-size:5rem;">👗</div>
+              <span class="product-badge new">NEW</span>
+              <button class="product-wishlist">♡</button>
+            </div>
+            <div class="product-info">
+              <div class="product-brand">Rangoli</div>
+              <div class="product-name">Embroidered Anarkali Kurti with Palazzo Set</div>
+              <div class="product-rating">
+                <span class="star-fill">★★★★</span><span style="color:var(--gold);font-size:.8rem;">★</span>
+                <span class="rating-count">(1,239)</span>
+              </div>
+              <div class="product-price-row">
+                <span class="product-price">₹449</span>
+                <span class="product-price-og">₹1,299</span>
+                <span class="product-discount">65% off</span>
+              </div>
+              <div class="free-delivery">✓ Free Delivery</div>
+            </div>
+          </div>
+        </a>
+      </div>
+      <!-- Product 3 -->
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="product.html" style="text-decoration:none;">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <div style="width:100%;height:100%;background:linear-gradient(135deg,#F9F4E4,#F0E8C4);display:flex;align-items:center;justify-content:center;font-size:5rem;">👘</div>
+              <span class="product-badge hot">HOT</span>
+              <button class="product-wishlist">♡</button>
+            </div>
+            <div class="product-info">
+              <div class="product-brand">Zafira</div>
+              <div class="product-name">Mirror Work Chaniya Choli Lehenga Set</div>
+              <div class="product-rating">
+                <span class="star-fill">★★★★★</span>
+                <span class="rating-count">(3,421)</span>
+              </div>
+              <div class="product-price-row">
+                <span class="product-price">₹1,299</span>
+                <span class="product-price-og">₹3,999</span>
+                <span class="product-discount">68% off</span>
+              </div>
+              <div class="free-delivery">✓ Free Delivery</div>
+            </div>
+          </div>
+        </a>
+      </div>
+      <!-- Product 4 -->
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="product.html" style="text-decoration:none;">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <div style="width:100%;height:100%;background:linear-gradient(135deg,#E4F9EE,#C4F0D8);display:flex;align-items:center;justify-content:center;font-size:5rem;">👔</div>
+              <button class="product-wishlist">♡</button>
+            </div>
+            <div class="product-info">
+              <div class="product-brand">Dastaan</div>
+              <div class="product-name">Men's Cotton Kurta Pajama Set Festive</div>
+              <div class="product-rating">
+                <span class="star-fill">★★★★</span>
+                <span class="rating-count">(892)</span>
+              </div>
+              <div class="product-price-row">
+                <span class="product-price">₹599</span>
+                <span class="product-price-og">₹1,599</span>
+                <span class="product-discount">63% off</span>
+              </div>
+              <div class="free-delivery">✓ Free Delivery</div>
+            </div>
+          </div>
+        </a>
+      </div>
+      <!-- Product 5 -->
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="product.html" style="text-decoration:none;">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <div style="width:100%;height:100%;background:linear-gradient(135deg,#F9E4F9,#F0C4F0);display:flex;align-items:center;justify-content:center;font-size:5rem;">💃</div>
+              <span class="product-badge">50% OFF</span>
+              <button class="product-wishlist">♡</button>
+            </div>
+            <div class="product-info">
+              <div class="product-brand">Nayaab</div>
+              <div class="product-name">Western Floral Print Maxi Dress Summer</div>
+              <div class="product-rating">
+                <span class="star-fill">★★★★★</span>
+                <span class="rating-count">(1,678)</span>
+              </div>
+              <div class="product-price-row">
+                <span class="product-price">₹299</span>
+                <span class="product-price-og">₹599</span>
+                <span class="product-discount">50% off</span>
+              </div>
+              <div class="free-delivery">✓ Free Delivery</div>
+            </div>
+          </div>
+        </a>
+      </div>
+      <!-- Product 6 -->
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="product.html" style="text-decoration:none;">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <div style="width:100%;height:100%;background:linear-gradient(135deg,#E4F0F9,#C4E0F0);display:flex;align-items:center;justify-content:center;font-size:5rem;">👚</div>
+              <span class="product-badge new">NEW</span>
+              <button class="product-wishlist">♡</button>
+            </div>
+            <div class="product-info">
+              <div class="product-brand">Trendset</div>
+              <div class="product-name">Women's Cotton Crop Top with Tie-Dye Print</div>
+              <div class="product-rating">
+                <span class="star-fill">★★★★</span>
+                <span class="rating-count">(445)</span>
+              </div>
+              <div class="product-price-row">
+                <span class="product-price">₹199</span>
+                <span class="product-price-og">₹499</span>
+                <span class="product-discount">60% off</span>
+              </div>
+              <div class="free-delivery">✓ Free Delivery</div>
+            </div>
+          </div>
+        </a>
+      </div>
+      <!-- Product 7 -->
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="product.html" style="text-decoration:none;">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <div style="width:100%;height:100%;background:linear-gradient(135deg,#FFF0E4,#FFE0C4);display:flex;align-items:center;justify-content:center;font-size:5rem;">🛍️</div>
+              <button class="product-wishlist">♡</button>
+            </div>
+            <div class="product-info">
+              <div class="product-brand">Bagtastic</div>
+              <div class="product-name">Women's Potli Bag Embroidered Ethnic</div>
+              <div class="product-rating">
+                <span class="star-fill">★★★★★</span>
+                <span class="rating-count">(2,103)</span>
+              </div>
+              <div class="product-price-row">
+                <span class="product-price">₹249</span>
+                <span class="product-price-og">₹799</span>
+                <span class="product-discount">69% off</span>
+              </div>
+              <div class="free-delivery">✓ Free Delivery</div>
+            </div>
+          </div>
+        </a>
+      </div>
+      <!-- Product 8 -->
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="product.html" style="text-decoration:none;">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <div style="width:100%;height:100%;background:linear-gradient(135deg,#F9EAE4,#F0D4C4);display:flex;align-items:center;justify-content:center;font-size:5rem;">💍</div>
+              <span class="product-badge hot">HOT</span>
+              <button class="product-wishlist">♡</button>
+            </div>
+            <div class="product-info">
+              <div class="product-brand">Ornam</div>
+              <div class="product-name">Kundan Oxidized Silver Jewellery Set Bridal</div>
+              <div class="product-rating">
+                <span class="star-fill">★★★★★</span>
+                <span class="rating-count">(4,782)</span>
+              </div>
+              <div class="product-price-row">
+                <span class="product-price">₹349</span>
+                <span class="product-price-og">₹1,299</span>
+                <span class="product-discount">73% off</span>
+              </div>
+              <div class="free-delivery">✓ Free Delivery</div>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Promo Banners -->
+<section class="section-pad-sm" style="background:var(--white);">
+  <div class="container">
+    <div class="row g-3">
+      <div class="col-12 col-md-5">
+        <div class="promo-banner promo-1" style="min-height:220px;">
+          <div style="font-size:3.5rem;position:absolute;right:24px;top:50%;transform:translateY(-50%);opacity:.15;font-size:7rem;">🥻</div>
+          <div style="font-size:.75rem;font-weight:700;letter-spacing:2px;color:var(--gold-light);margin-bottom:6px;">EXCLUSIVE OFFER</div>
+          <h3>Saree Festival<br>Up to 80% Off</h3>
+          <p>Silks, Chiffons, Georgettes & more</p>
+          <a href="shop.html" class="promo-cta">Shop Sarees →</a>
+        </div>
+      </div>
+      <div class="col-12 col-md-7">
+        <div class="row g-3">
+          <div class="col-12 col-sm-6">
+            <div class="promo-banner promo-2" style="min-height:100px;">
+              <div style="font-size:4rem;position:absolute;right:16px;bottom:-10px;opacity:.2;">👗</div>
+              <div style="font-size:.7rem;font-weight:700;letter-spacing:1px;opacity:.8;margin-bottom:4px;">NEW ARRIVALS</div>
+              <h3 style="font-size:1.2rem;">Western Wear<br>from ₹199</h3>
+              <a href="shop.html" class="promo-cta" style="font-size:.75rem;padding:6px 16px;">Explore →</a>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6">
+            <div class="promo-banner promo-3" style="min-height:100px;">
+              <div style="font-size:4rem;position:absolute;right:16px;bottom:-10px;opacity:.2;">👔</div>
+              <div style="font-size:.7rem;font-weight:700;letter-spacing:1px;opacity:.8;margin-bottom:4px;">MEN'S SPECIAL</div>
+              <h3 style="font-size:1.2rem;">Festive Kurtas<br>Under ₹599</h3>
+              <a href="shop.html" class="promo-cta" style="font-size:.75rem;padding:6px 16px;">Shop Men →</a>
+            </div>
+          </div>
+          <div class="col-12">
+            <div style="background:linear-gradient(135deg,#1A1A2E,#2D1B4E);border-radius:var(--radius-lg);padding:20px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;">
+              <div>
+                <div style="font-size:.75rem;color:var(--gold-light);font-weight:700;letter-spacing:2px;margin-bottom:4px;">DOWNLOAD THE APP</div>
+                <div style="color:#fff;font-size:1.1rem;font-weight:800;">Get Extra 10% Off on App Orders</div>
+                <div style="color:rgba(255,255,255,.6);font-size:.8rem;margin-top:4px;">Use code: <strong style="color:var(--gold-light);">APPONLY10</strong></div>
+              </div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <div style="background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:10px;padding:8px 16px;color:#fff;font-size:.8rem;font-weight:600;">📱 App Store</div>
+                <div style="background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:10px;padding:8px 16px;color:#fff;font-size:.8rem;font-weight:600;">🤖 Play Store</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- New Arrivals -->
+<section class="section-pad" style="background:var(--cream);">
+  <div class="container">
+    <div class="d-flex align-items-end justify-content-between mb-4">
+      <div>
+        <p class="section-eyebrow">🆕 Just Dropped</p>
+        <h2 class="section-title mb-0">New Arrivals</h2>
+      </div>
+      <a href="shop.html" class="btn-outline-vastraa btn-sm">View All</a>
+    </div>
+    <div class="row g-3">
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="product.html" style="text-decoration:none;">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <div style="width:100%;height:100%;background:linear-gradient(135deg,#FCE4EC,#F8BBD9);display:flex;align-items:center;justify-content:center;font-size:5rem;">🌸</div>
+              <span class="product-badge new">NEW</span>
+              <button class="product-wishlist">♡</button>
+            </div>
+            <div class="product-info">
+              <div class="product-brand">Pehnaawa</div>
+              <div class="product-name">Floral Chikankari Kurti Long Sleeve</div>
+              <div class="product-rating"><span class="star-fill">★★★★★</span><span class="rating-count">(128)</span></div>
+              <div class="product-price-row">
+                <span class="product-price">₹379</span>
+                <span class="product-price-og">₹999</span>
+                <span class="product-discount">62% off</span>
+              </div>
+              <div class="free-delivery">✓ Free Delivery</div>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="product.html" style="text-decoration:none;">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <div style="width:100%;height:100%;background:linear-gradient(135deg,#E8F5E9,#C8E6C9);display:flex;align-items:center;justify-content:center;font-size:5rem;">🎋</div>
+              <span class="product-badge new">NEW</span>
+              <button class="product-wishlist">♡</button>
+            </div>
+            <div class="product-info">
+              <div class="product-brand">Zephyr</div>
+              <div class="product-name">Men's Linen Casual Shirt Summer Ready</div>
+              <div class="product-rating"><span class="star-fill">★★★★</span><span class="rating-count">(67)</span></div>
+              <div class="product-price-row">
+                <span class="product-price">₹349</span>
+                <span class="product-price-og">₹899</span>
+                <span class="product-discount">61% off</span>
+              </div>
+              <div class="free-delivery">✓ Free Delivery</div>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="product.html" style="text-decoration:none;">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <div style="width:100%;height:100%;background:linear-gradient(135deg,#EDE7F6,#D1C4E9);display:flex;align-items:center;justify-content:center;font-size:5rem;">👑</div>
+              <span class="product-badge new">NEW</span>
+              <button class="product-wishlist">♡</button>
+            </div>
+            <div class="product-info">
+              <div class="product-brand">Regal</div>
+              <div class="product-name">Heavy Work Bridal Dupatta Embellished</div>
+              <div class="product-rating"><span class="star-fill">★★★★★</span><span class="rating-count">(204)</span></div>
+              <div class="product-price-row">
+                <span class="product-price">₹799</span>
+                <span class="product-price-og">₹2,499</span>
+                <span class="product-discount">68% off</span>
+              </div>
+              <div class="free-delivery">✓ Free Delivery</div>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="product.html" style="text-decoration:none;">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <div style="width:100%;height:100%;background:linear-gradient(135deg,#FFF3E0,#FFE0B2);display:flex;align-items:center;justify-content:center;font-size:5rem;">👟</div>
+              <span class="product-badge new">NEW</span>
+              <button class="product-wishlist">♡</button>
+            </div>
+            <div class="product-info">
+              <div class="product-brand">Footoria</div>
+              <div class="product-name">Women's Embroidered Juttis Ethnic Flats</div>
+              <div class="product-rating"><span class="star-fill">★★★★</span><span class="rating-count">(389)</span></div>
+              <div class="product-price-row">
+                <span class="product-price">₹299</span>
+                <span class="product-price-og">₹899</span>
+                <span class="product-discount">67% off</span>
+              </div>
+              <div class="free-delivery">✓ Free Delivery</div>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="vastraa-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-12 col-md-4 col-lg-3">
+        <div class="footer-logo">Vastraa™</div>
+        <p class="footer-tagline">India's most loved fashion destination. Style for every occasion, budget, and body.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn">f</a>
+          <a href="#" class="social-btn">in</a>
+          <a href="#" class="social-btn">tw</a>
+          <a href="#" class="social-btn">yt</a>
+          <a href="#" class="social-btn">ig</a>
+        </div>
+      </div>
+      <div class="col-6 col-md-2">
+        <div class="footer-heading">Shop</div>
+        <ul class="footer-links">
+          <li><a href="shop.html">Women</a></li>
+          <li><a href="shop.html">Men</a></li>
+          <li><a href="shop.html">Kids</a></li>
+          <li><a href="shop.html">Ethnic Wear</a></li>
+          <li><a href="shop.html">Western Wear</a></li>
+          <li><a href="shop.html">Accessories</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-2">
+        <div class="footer-heading">Help</div>
+        <ul class="footer-links">
+          <li><a href="help.html">Contact Us</a></li>
+          <li><a href="help.html">Track Order</a></li>
+          <li><a href="help.html">Returns</a></li>
+          <li><a href="help.html">Size Guide</a></li>
+          <li><a href="help.html">FAQs</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-2">
+        <div class="footer-heading">Company</div>
+        <ul class="footer-links">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Sell on Vastraa</a></li>
+          <li><a href="#">Affiliate</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-2">
+        <div class="footer-heading">Legal</div>
+        <ul class="footer-links">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Use</a></li>
+          <li><a href="#">Refund Policy</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2025 Vastraa Fashion Pvt. Ltd. All rights reserved.</div>
+      <div class="payment-icons">
+        <span class="payment-chip">UPI</span>
+        <span class="payment-chip">VISA</span>
+        <span class="payment-chip">MC</span>
+        <span class="payment-chip">NET</span>
+        <span class="payment-chip">COD</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

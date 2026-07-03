@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login — Vastraa Fashion</title>
+  <link rel="stylesheet" href="bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="top-bar">🎉 FREE DELIVERY on orders above ₹199 &nbsp;|&nbsp; New user? Get 50% off with <strong>VASTRAA50</strong></div>
+
+<nav class="vastraa-navbar">
+  <div class="container-fluid px-4">
+    <div class="d-flex align-items-center w-100 gap-3">
+      <a href="index.html" class="navbar-logo">Vastraa<span>™</span></a>
+      <div class="ms-auto d-flex gap-3 align-items-center">
+        <span style="font-size:.85rem;color:var(--grey);">Don't have an account?</span>
+        <a href="register.html" class="btn-outline-vastraa" style="padding:8px 20px;font-size:.85rem;">Sign Up Free</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="auth-wrap">
+  <div class="container py-5">
+    <div class="row justify-content-center align-items-center g-5">
+
+      <!-- Left: Brand -->
+      <div class="col-12 col-lg-5 d-none d-lg-block">
+        <div style="padding:40px 20px;">
+          <div style="font-size:3rem;font-weight:900;background:linear-gradient(135deg,var(--primary),var(--coral));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:12px;">Vastraa™</div>
+          <h2 style="font-size:1.8rem;font-weight:800;color:var(--charcoal);margin-bottom:12px;">Welcome Back,<br>Fashion Lover!</h2>
+          <p style="color:var(--grey);font-size:.95rem;margin-bottom:28px;">Sign in to access your wishlist, track orders, and unlock exclusive member deals.</p>
+          <div style="display:flex;flex-direction:column;gap:14px;">
+            <div style="display:flex;align-items:center;gap:14px;">
+              <div style="width:44px;height:44px;background:linear-gradient(135deg,rgba(155,27,110,.1),rgba(242,92,120,.1));border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;flex-shrink:0;">🎁</div>
+              <div><div style="font-size:.88rem;font-weight:700;color:var(--charcoal);">Exclusive Member Deals</div><div style="font-size:.78rem;color:var(--grey);">Get upto 80% off on 50,000+ products</div></div>
+            </div>
+            <div style="display:flex;align-items:center;gap:14px;">
+              <div style="width:44px;height:44px;background:linear-gradient(135deg,rgba(46,204,113,.1),rgba(39,174,96,.1));border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;flex-shrink:0;">🚀</div>
+              <div><div style="font-size:.88rem;font-weight:700;color:var(--charcoal);">Fast Checkout</div><div style="font-size:.78rem;color:var(--grey);">Saved addresses for quick ordering</div></div>
+            </div>
+            <div style="display:flex;align-items:center;gap:14px;">
+              <div style="width:44px;height:44px;background:linear-gradient(135deg,rgba(255,184,0,.1),rgba(255,140,0,.1));border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;flex-shrink:0;">📦</div>
+              <div><div style="font-size:.88rem;font-weight:700;color:var(--charcoal);">Order Tracking</div><div style="font-size:.78rem;color:var(--grey);">Real-time updates on all your orders</div></div>
+            </div>
+          </div>
+          <div style="background:var(--white);border-radius:16px;padding:20px;margin-top:28px;box-shadow:var(--shadow-md);">
+            <div style="color:var(--gold);font-size:1rem;margin-bottom:8px;">★★★★★</div>
+            <p style="font-size:.85rem;color:var(--charcoal);font-style:italic;margin-bottom:10px;">"Vastraa has the best saree collection at unbeatable prices. My go-to for ethnic wear!"</p>
+            <div style="font-size:.8rem;font-weight:700;color:var(--charcoal);">Meena R. <span style="color:var(--grey);font-weight:400;">· Mumbai</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Login Form -->
+      <div class="col-12 col-md-8 col-lg-5">
+        <div class="auth-card">
+          <div class="auth-logo">
+            <span style="font-size:2.2rem;font-weight:900;background:linear-gradient(135deg,var(--primary),var(--coral));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Vastraa™</span>
+          </div>
+          <h2 class="auth-title">Sign In to Your Account</h2>
+          <p class="auth-sub">New customer? <a href="register.html" style="color:var(--primary);font-weight:700;text-decoration:none;">Create Account</a></p>
+
+          <!-- OTP Login (Google Safe) -->
+          <div style="background:linear-gradient(135deg,rgba(155,27,110,.05),rgba(242,92,120,.05));border:1.5px solid rgba(155,27,110,.15);border-radius:12px;padding:20px;margin-bottom:20px;">
+            <div style="font-size:.85rem;font-weight:700;color:var(--charcoal);margin-bottom:14px;">📱 Login with Mobile OTP</div>
+            <div style="margin-bottom:12px;">
+              <label class="form-label" style="font-size:.83rem;font-weight:600;color:var(--charcoal);">Mobile Number</label>
+              <div class="input-group">
+                <span class="input-group-text" style="background:var(--cream-dark);font-size:.9rem;font-weight:600;">🇮🇳 +91</span>
+                <input type="tel" class="form-control" placeholder="Enter 10-digit mobile number" maxlength="10" style="font-size:.9rem;border-radius:0 10px 10px 0;padding:11px 14px;">
+              </div>
+            </div>
+            <button class="btn-primary-vastraa w-100" style="padding:13px;font-size:.95rem;border-radius:10px;display:block;text-align:center;">
+              📲 Send OTP
+            </button>
+            <div style="font-size:.75rem;color:var(--grey);text-align:center;margin-top:8px;">OTP will be sent to your registered mobile number</div>
+          </div>
+
+          <div class="auth-divider">or login with email</div>
+
+          <!-- Email Login (NO password field) -->
+          <div style="margin-bottom:16px;">
+            <label class="form-label" style="font-size:.85rem;font-weight:600;color:var(--charcoal);">Email Address</label>
+            <input type="email" class="form-control" placeholder="Enter your email address" style="border-radius:10px;padding:12px 16px;font-size:.9rem;">
+          </div>
+
+          <div style="margin-bottom:20px;">
+            <label class="form-label" style="font-size:.85rem;font-weight:600;color:var(--charcoal);">Enter OTP sent to Email</label>
+            <div style="display:flex;gap:8px;">
+              <input type="tel" class="form-control" placeholder="●" maxlength="1" style="border-radius:10px;padding:12px;font-size:1.2rem;text-align:center;font-weight:700;width:52px;flex-shrink:0;">
+              <input type="tel" class="form-control" placeholder="●" maxlength="1" style="border-radius:10px;padding:12px;font-size:1.2rem;text-align:center;font-weight:700;width:52px;flex-shrink:0;">
+              <input type="tel" class="form-control" placeholder="●" maxlength="1" style="border-radius:10px;padding:12px;font-size:1.2rem;text-align:center;font-weight:700;width:52px;flex-shrink:0;">
+              <input type="tel" class="form-control" placeholder="●" maxlength="1" style="border-radius:10px;padding:12px;font-size:1.2rem;text-align:center;font-weight:700;width:52px;flex-shrink:0;">
+              <input type="tel" class="form-control" placeholder="●" maxlength="1" style="border-radius:10px;padding:12px;font-size:1.2rem;text-align:center;font-weight:700;width:52px;flex-shrink:0;">
+              <input type="tel" class="form-control" placeholder="●" maxlength="1" style="border-radius:10px;padding:12px;font-size:1.2rem;text-align:center;font-weight:700;width:52px;flex-shrink:0;">
+            </div>
+            <div style="display:flex;justify-content:space-between;margin-top:8px;">
+              <span style="font-size:.78rem;color:var(--grey);">Didn't receive OTP?</span>
+              <a href="#" style="font-size:.78rem;color:var(--primary);font-weight:600;text-decoration:none;">Resend OTP</a>
+            </div>
+          </div>
+
+          <div style="display:flex;align-items:center;margin-bottom:22px;">
+            <div class="form-check" style="margin:0;">
+              <input type="checkbox" class="form-check-input" id="remember" checked style="accent-color:var(--primary);">
+              <label class="form-check-label" for="remember" style="font-size:.83rem;color:var(--grey);">Keep me signed in</label>
+            </div>
+          </div>
+
+          <button class="btn-primary-vastraa w-100" style="padding:14px;font-size:1rem;border-radius:10px;display:block;text-align:center;">
+            ✅ Verify & Sign In
+          </button>
+
+          <div style="text-align:center;margin-top:16px;font-size:.82rem;color:var(--grey);">
+            By signing in, you agree to our
+            <a href="#" style="color:var(--primary);text-decoration:none;font-weight:600;">Terms of Use</a> &amp;
+            <a href="#" style="color:var(--primary);text-decoration:none;font-weight:600;">Privacy Policy</a>
+          </div>
+
+          <div style="text-align:center;margin-top:20px;font-size:.85rem;color:var(--grey);">
+            New to Vastraa? <a href="register.html" style="color:var(--primary);font-weight:700;text-decoration:none;">Create a free account →</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<footer class="vastraa-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-12 col-md-4"><div class="footer-logo">Vastraa™</div><p class="footer-tagline">India's most loved fashion destination.</p></div>
+      <div class="col-6 col-md-2"><div class="footer-heading">Shop</div><ul class="footer-links"><li><a href="shop.html">Women</a></li><li><a href="shop.html">Men</a></li><li><a href="shop.html">Kids</a></li></ul></div>
+      <div class="col-6 col-md-2"><div class="footer-heading">Help</div><ul class="footer-links"><li><a href="help.html">Contact Us</a></li><li><a href="help.html">FAQs</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><div>© 2025 Vastraa Fashion Pvt. Ltd.</div><div class="payment-icons"><span class="payment-chip">UPI</span><span class="payment-chip">VISA</span><span class="payment-chip">MC</span><span class="payment-chip">COD</span></div></div>
+  </div>
+</footer>
+</body>
+</html>

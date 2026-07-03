@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop — Vastraa</title>
+  <link rel="stylesheet" href="bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Top Bar -->
+<div class="top-bar">🎉 FREE DELIVERY on orders above ₹199 &nbsp;|&nbsp; Use code <strong>VASTRAA50</strong> for 50% off &nbsp;|&nbsp; 🚚 Easy 7-day returns</div>
+
+<!-- Navbar -->
+<nav class="vastraa-navbar">
+  <div class="container-fluid px-4">
+    <div class="d-flex align-items-center w-100 gap-3">
+      <a href="index.html" class="navbar-logo">Vastraa<span>™</span></a>
+      <div class="nav-search-wrap">
+        <div class="nav-search">
+          <input type="text" placeholder="Search for sarees, kurtis, dresses..." value="Women Ethnic Wear">
+          <button><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:18px;height:18px;"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></button>
+        </div>
+      </div>
+      <div class="d-flex align-items-center gap-1 ms-auto">
+        <a href="login.html" class="nav-icon-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Profile</span></a>
+        <a href="cart.html" class="nav-icon-btn" style="position:relative;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span>Cart</span><span class="nav-badge">3</span></a>
+      </div>
+    </div>
+  </div>
+</nav>
+<div class="category-nav">
+  <div class="container-fluid px-4">
+    <a href="shop.html" class="active">All</a><a href="shop.html">Women Ethnic</a><a href="shop.html">Men's Wear</a><a href="shop.html">Sarees</a><a href="shop.html">Kurtis</a><a href="shop.html">Dresses</a><a href="shop.html">Lehengas</a><a href="shop.html">Tops</a><a href="shop.html">Bottoms</a><a href="shop.html">Kids Wear</a><a href="shop.html">Accessories</a>
+  </div>
+</div>
+
+<!-- Breadcrumb -->
+<div style="background:var(--white);padding:10px 0;border-bottom:1px solid var(--grey-light);">
+  <div class="container">
+    <ol class="breadcrumb mb-0" style="font-size:.82rem;">
+      <li class="breadcrumb-item"><a href="index.html" style="color:var(--primary);text-decoration:none;">Home</a></li>
+      <li class="breadcrumb-item active" style="color:var(--grey);">Women Ethnic Wear</li>
+    </ol>
+  </div>
+</div>
+
+<div class="container py-4">
+  <div class="row g-4">
+
+    <!-- Filter Sidebar -->
+    <div class="col-12 col-lg-3">
+      <div class="filter-sidebar">
+        <div class="d-flex align-items-center justify-content-between mb-3">
+          <h5 class="mb-0 fw-bold" style="font-size:1rem;">Filters</h5>
+          <a href="shop.html" style="font-size:.8rem;color:var(--primary);text-decoration:none;font-weight:600;">Clear All</a>
+        </div>
+
+        <!-- Category -->
+        <div class="filter-section">
+          <div class="filter-heading">Category</div>
+          <div class="filter-item"><input type="checkbox" class="form-check-input" id="c1" checked><label for="c1">Sarees <span class="filter-count">4.2K</span></label></div>
+          <div class="filter-item"><input type="checkbox" class="form-check-input" id="c2"><label for="c2">Kurtis <span class="filter-count">8.1K</span></label></div>
+          <div class="filter-item"><input type="checkbox" class="form-check-input" id="c3"><label for="c3">Lehengas <span class="filter-count">2.3K</span></label></div>
+          <div class="filter-item"><input type="checkbox" class="form-check-input" id="c4"><label for="c4">Tops <span class="filter-count">6.8K</span></label></div>
+          <div class="filter-item"><input type="checkbox" class="form-check-input" id="c5"><label for="c5">Dresses <span class="filter-count">3.9K</span></label></div>
+          <div class="filter-item"><input type="checkbox" class="form-check-input" id="c6"><label for="c6">Suits &amp; Sets <span class="filter-count">1.7K</span></label></div>
+        </div>
+
+        <!-- Brand -->
+        <div class="filter-section">
+          <div class="filter-heading">Brand</div>
+          <div class="filter-item"><input type="checkbox" class="form-check-input" id="b1" checked><label for="b1">Silkara <span class="filter-count">312</span></label></div>
+          <div class="filter-item"><input type="checkbox" class="form-check-input" id="b2"><label for="b2">Rangoli <span class="filter-count">248</span></label></div>
+          <div class="filter-item"><input type="checkbox" class="form-check-input" id="b3"><label for="b3">Zafira <span class="filter-count">189</span></label></div>
+          <div class="filter-item"><input type="checkbox" class="form-check-input" id="b4"><label for="b4">Pehnaawa <span class="filter-count">421</span></label></div>
+          <div class="filter-item"><input type="checkbox" class="form-check-input" id="b5"><label for="b5">Nayaab <span class="filter-count">156</span></label></div>
+        </div>
+
+        <!-- Price Range -->
+        <div class="filter-section">
+          <div class="filter-heading">Price Range</div>
+          <div class="price-range-bar"></div>
+          <div class="d-flex justify-content-between" style="font-size:.8rem;color:var(--grey);">
+            <span>₹199</span><span>₹5,000+</span>
+          </div>
+          <div class="row g-2 mt-2">
+            <div class="col-6"><input type="text" class="form-control" style="font-size:.8rem;padding:6px 10px;" value="₹199" placeholder="Min"></div>
+            <div class="col-6"><input type="text" class="form-control" style="font-size:.8rem;padding:6px 10px;" value="₹2,000" placeholder="Max"></div>
+          </div>
+          <div class="mt-2">
+            <div class="filter-item"><input type="checkbox" class="form-check-input" id="p1"><label for="p1">Under ₹300</label></div>
+            <div class="filter-item"><input type="checkbox" class="form-check-input" id="p2" checked><label for="p2">₹300 – ₹700</label></div>
+            <div class="filter-item"><input type="checkbox" class="form-check-input" id="p3"><label for="p3">₹700 – ₹1,500</label></div>
+            <div class="filter-item"><input type="checkbox" class="form-check-input" id="p4"><label for="p4">Above ₹1,500</label></div>
+          </div>
+        </div>
+
+        <!-- Color -->
+        <div class="filter-section">
+          <div class="filter-heading">Color</div>
+          <div class="color-chips">
+            <div class="color-chip active" style="background:#E53935;" title="Red"></div>
+            <div class="color-chip" style="background:#1E88E5;" title="Blue"></div>
+            <div class="color-chip" style="background:#43A047;" title="Green"></div>
+            <div class="color-chip" style="background:#FFB300;" title="Yellow"></div>
+            <div class="color-chip" style="background:#8E24AA;" title="Purple"></div>
+            <div class="color-chip" style="background:#F48FB1;" title="Pink"></div>
+            <div class="color-chip" style="background:#FF7043;" title="Orange"></div>
+            <div class="color-chip" style="background:#212121;" title="Black"></div>
+            <div class="color-chip" style="background:#FAFAFA;border:1px solid #ddd;" title="White"></div>
+            <div class="color-chip" style="background:#A1887F;" title="Brown"></div>
+          </div>
+        </div>
+
+        <!-- Size -->
+        <div class="filter-section">
+          <div class="filter-heading">Size</div>
+          <div class="size-chips">
+            <div class="size-chip">XS</div>
+            <div class="size-chip active">S</div>
+            <div class="size-chip active">M</div>
+            <div class="size-chip">L</div>
+            <div class="size-chip">XL</div>
+            <div class="size-chip">XXL</div>
+            <div class="size-chip">3XL</div>
+            <div class="size-chip">Free</div>
+          </div>
+        </div>
+
+        <!-- Rating -->
+        <div class="filter-section">
+          <div class="filter-heading">Customer Rating</div>
+          <div class="rating-filter">
+            <div class="rating-row"><input type="checkbox" class="form-check-input" id="r4" checked><label for="r4" style="font-size:.85rem;cursor:pointer;"><span style="color:var(--gold);">★★★★</span>★ &amp; above</label></div>
+            <div class="rating-row"><input type="checkbox" class="form-check-input" id="r3"><label for="r3" style="font-size:.85rem;cursor:pointer;"><span style="color:var(--gold);">★★★</span>★★ &amp; above</label></div>
+            <div class="rating-row"><input type="checkbox" class="form-check-input" id="r2"><label for="r2" style="font-size:.85rem;cursor:pointer;"><span style="color:var(--gold);">★★</span>★★★ &amp; above</label></div>
+          </div>
+        </div>
+
+        <!-- Discount -->
+        <div class="filter-section">
+          <div class="filter-heading">Discount</div>
+          <div class="filter-item"><input type="checkbox" class="form-check-input" id="d1"><label for="d1">10% and above</label></div>
+          <div class="filter-item"><input type="checkbox" class="form-check-input" id="d2"><label for="d2">30% and above</label></div>
+          <div class="filter-item"><input type="checkbox" class="form-check-input" id="d3" checked><label for="d3">50% and above</label></div>
+          <div class="filter-item"><input type="checkbox" class="form-check-input" id="d4"><label for="d4">70% and above</label></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Grid -->
+    <div class="col-12 col-lg-9">
+      <!-- Sort Bar -->
+      <div class="sort-bar">
+        <div class="result-count"><span>24,318</span> products found</div>
+        <div class="d-flex align-items-center gap-3 flex-wrap">
+          <div class="d-flex align-items-center gap-2">
+            <span style="font-size:.85rem;color:var(--grey);white-space:nowrap;">Sort by:</span>
+            <select class="form-select" style="font-size:.85rem;padding:6px 30px 6px 12px;width:auto;border-radius:8px;border-color:var(--grey-light);">
+              <option>Recommended</option>
+              <option>Price: Low to High</option>
+              <option>Price: High to Low</option>
+              <option>Newest First</option>
+              <option>Best Rating</option>
+              <option>Most Popular</option>
+            </select>
+          </div>
+          <div class="d-flex gap-1">
+            <button style="background:var(--primary);color:#fff;border:none;border-radius:6px;width:32px;height:32px;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:1rem;">⊞</button>
+            <button style="background:var(--grey-light);color:var(--grey);border:none;border-radius:6px;width:32px;height:32px;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:1rem;">☰</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Active Filters -->
+      <div class="d-flex gap-2 flex-wrap mb-3">
+        <span class="chip">Women's Ethnic <span style="cursor:pointer;margin-left:4px;">×</span></span>
+        <span class="chip">Sarees <span style="cursor:pointer;margin-left:4px;">×</span></span>
+        <span class="chip">₹300 – ₹700 <span style="cursor:pointer;margin-left:4px;">×</span></span>
+        <span class="chip">4★ & above <span style="cursor:pointer;margin-left:4px;">×</span></span>
+        <span class="chip">50% off+ <span style="cursor:pointer;margin-left:4px;">×</span></span>
+      </div>
+
+      <!-- Products -->
+      <div class="row g-3">
+        <!-- 12 product cards -->
+        <div class="col-6 col-md-4 col-xl-3"><a href="product.html" style="text-decoration:none;"><div class="product-card"><div class="product-img-wrap"><div style="width:100%;height:100%;background:linear-gradient(135deg,#F9E4EE,#F0C4D8);display:flex;align-items:center;justify-content:center;font-size:4.5rem;">🥻</div><span class="product-badge">65% OFF</span><button class="product-wishlist">♡</button></div><div class="product-info"><div class="product-brand">Silkara</div><div class="product-name">Pure Banarasi Silk Saree Golden Zari</div><div class="product-rating"><span class="star-fill">★★★★★</span><span class="rating-count">(2,847)</span></div><div class="product-price-row"><span class="product-price">₹899</span><span class="product-price-og">₹2,599</span><span class="product-discount">65% off</span></div><div class="free-delivery">✓ Free Delivery</div></div></div></a></div>
+        <div class="col-6 col-md-4 col-xl-3"><a href="product.html" style="text-decoration:none;"><div class="product-card"><div class="product-img-wrap"><div style="width:100%;height:100%;background:linear-gradient(135deg,#E4EEF9,#C4D8F0);display:flex;align-items:center;justify-content:center;font-size:4.5rem;">👗</div><span class="product-badge new">NEW</span><button class="product-wishlist">♡</button></div><div class="product-info"><div class="product-brand">Rangoli</div><div class="product-name">Embroidered Anarkali Kurti Palazzo Set</div><div class="product-rating"><span class="star-fill">★★★★</span><span class="rating-count">(1,239)</span></div><div class="product-price-row"><span class="product-price">₹449</span><span class="product-price-og">₹1,299</span><span class="product-discount">65% off</span></div><div class="free-delivery">✓ Free Delivery</div></div></div></a></div>
+        <div class="col-6 col-md-4 col-xl-3"><a href="product.html" style="text-decoration:none;"><div class="product-card"><div class="product-img-wrap"><div style="width:100%;height:100%;background:linear-gradient(135deg,#F9F4E4,#F0E8C4);display:flex;align-items:center;justify-content:center;font-size:4.5rem;">👘</div><span class="product-badge hot">HOT</span><button class="product-wishlist">♡</button></div><div class="product-info"><div class="product-brand">Zafira</div><div class="product-name">Mirror Work Chaniya Choli Lehenga</div><div class="product-rating"><span class="star-fill">★★★★★</span><span class="rating-count">(3,421)</span></div><div class="product-price-row"><span class="product-price">₹1,299</span><span class="product-price-og">₹3,999</span><span class="product-discount">68% off</span></div><div class="free-delivery">✓ Free Delivery</div></div></div></a></div>
+        <div class="col-6 col-md-4 col-xl-3"><a href="product.html" style="text-decoration:none;"><div class="product-card"><div class="product-img-wrap"><div style="width:100%;height:100%;background:linear-gradient(135deg,#FCE4EC,#F8BBD9);display:flex;align-items:center;justify-content:center;font-size:4.5rem;">🌸</div><button class="product-wishlist">♡</button></div><div class="product-info"><div class="product-brand">Pehnaawa</div><div class="product-name">Floral Chikankari Kurti Long Sleeve Cotton</div><div class="product-rating"><span class="star-fill">★★★★★</span><span class="rating-count">(128)</span></div><div class="product-price-row"><span class="product-price">₹379</span><span class="product-price-og">₹999</span><span class="product-discount">62% off</span></div><div class="free-delivery">✓ Free Delivery</div></div></div></a></div>
+        <div class="col-6 col-md-4 col-xl-3"><a href="product.html" style="text-decoration:none;"><div class="product-card"><div class="product-img-wrap"><div style="width:100%;height:100%;background:linear-gradient(135deg,#E4F9EE,#C4F0D8);display:flex;align-items:center;justify-content:center;font-size:4.5rem;">💃</div><span class="product-badge">50% OFF</span><button class="product-wishlist">♡</button></div><div class="product-info"><div class="product-brand">Nayaab</div><div class="product-name">Western Floral Print Maxi Dress Summer</div><div class="product-rating"><span class="star-fill">★★★★★</span><span class="rating-count">(1,678)</span></div><div class="product-price-row"><span class="product-price">₹299</span><span class="product-price-og">₹599</span><span class="product-discount">50% off</span></div><div class="free-delivery">✓ Free Delivery</div></div></div></a></div>
+        <div class="col-6 col-md-4 col-xl-3"><a href="product.html" style="text-decoration:none;"><div class="product-card"><div class="product-img-wrap"><div style="width:100%;height:100%;background:linear-gradient(135deg,#EDE7F6,#D1C4E9);display:flex;align-items:center;justify-content:center;font-size:4.5rem;">👑</div><button class="product-wishlist">♡</button></div><div class="product-info"><div class="product-brand">Regal</div><div class="product-name">Heavy Work Bridal Dupatta Embellished</div><div class="product-rating"><span class="star-fill">★★★★★</span><span class="rating-count">(204)</span></div><div class="product-price-row"><span class="product-price">₹799</span><span class="product-price-og">₹2,499</span><span class="product-discount">68% off</span></div><div class="free-delivery">✓ Free Delivery</div></div></div></a></div>
+        <div class="col-6 col-md-4 col-xl-3"><a href="product.html" style="text-decoration:none;"><div class="product-card"><div class="product-img-wrap"><div style="width:100%;height:100%;background:linear-gradient(135deg,#FFF3E0,#FFE0B2);display:flex;align-items:center;justify-content:center;font-size:4.5rem;">🧣</div><span class="product-badge">55% OFF</span><button class="product-wishlist">♡</button></div><div class="product-info"><div class="product-brand">WrapIt</div><div class="product-name">Silk Blend Printed Stole Dupatta Lightweight</div><div class="product-rating"><span class="star-fill">★★★★</span><span class="rating-count">(567)</span></div><div class="product-price-row"><span class="product-price">₹199</span><span class="product-price-og">₹449</span><span class="product-discount">55% off</span></div><div class="free-delivery">✓ Free Delivery</div></div></div></a></div>
+        <div class="col-6 col-md-4 col-xl-3"><a href="product.html" style="text-decoration:none;"><div class="product-card"><div class="product-img-wrap"><div style="width:100%;height:100%;background:linear-gradient(135deg,#F9EAE4,#F0D4C4);display:flex;align-items:center;justify-content:center;font-size:4.5rem;">👚</div><button class="product-wishlist">♡</button></div><div class="product-info"><div class="product-brand">Trendset</div><div class="product-name">Women Cotton Crop Top Tie-Dye Print</div><div class="product-rating"><span class="star-fill">★★★★</span><span class="rating-count">(445)</span></div><div class="product-price-row"><span class="product-price">₹199</span><span class="product-price-og">₹499</span><span class="product-discount">60% off</span></div><div class="free-delivery">✓ Free Delivery</div></div></div></a></div>
+        <div class="col-6 col-md-4 col-xl-3"><a href="product.html" style="text-decoration:none;"><div class="product-card"><div class="product-img-wrap"><div style="width:100%;height:100%;background:linear-gradient(135deg,#E8F5E9,#C8E6C9);display:flex;align-items:center;justify-content:center;font-size:4.5rem;">🛍️</div><span class="product-badge hot">HOT</span><button class="product-wishlist">♡</button></div><div class="product-info"><div class="product-brand">Bagtastic</div><div class="product-name">Women Potli Bag Embroidered Ethnic Clutch</div><div class="product-rating"><span class="star-fill">★★★★★</span><span class="rating-count">(2,103)</span></div><div class="product-price-row"><span class="product-price">₹249</span><span class="product-price-og">₹799</span><span class="product-discount">69% off</span></div><div class="free-delivery">✓ Free Delivery</div></div></div></a></div>
+        <div class="col-6 col-md-4 col-xl-3"><a href="product.html" style="text-decoration:none;"><div class="product-card"><div class="product-img-wrap"><div style="width:100%;height:100%;background:linear-gradient(135deg,#FCE4EC,#FFB3C1);display:flex;align-items:center;justify-content:center;font-size:4.5rem;">💍</div><button class="product-wishlist">♡</button></div><div class="product-info"><div class="product-brand">Ornam</div><div class="product-name">Kundan Oxidized Silver Jewellery Set</div><div class="product-rating"><span class="star-fill">★★★★★</span><span class="rating-count">(4,782)</span></div><div class="product-price-row"><span class="product-price">₹349</span><span class="product-price-og">₹1,299</span><span class="product-discount">73% off</span></div><div class="free-delivery">✓ Free Delivery</div></div></div></a></div>
+        <div class="col-6 col-md-4 col-xl-3"><a href="product.html" style="text-decoration:none;"><div class="product-card"><div class="product-img-wrap"><div style="width:100%;height:100%;background:linear-gradient(135deg,#E0F7FA,#B2EBF2);display:flex;align-items:center;justify-content:center;font-size:4.5rem;">👟</div><span class="product-badge new">NEW</span><button class="product-wishlist">♡</button></div><div class="product-info"><div class="product-brand">Footoria</div><div class="product-name">Women Embroidered Juttis Ethnic Flats</div><div class="product-rating"><span class="star-fill">★★★★</span><span class="rating-count">(389)</span></div><div class="product-price-row"><span class="product-price">₹299</span><span class="product-price-og">₹899</span><span class="product-discount">67% off</span></div><div class="free-delivery">✓ Free Delivery</div></div></div></a></div>
+        <div class="col-6 col-md-4 col-xl-3"><a href="product.html" style="text-decoration:none;"><div class="product-card"><div class="product-img-wrap"><div style="width:100%;height:100%;background:linear-gradient(135deg,#FFF8E1,#FFECB3);display:flex;align-items:center;justify-content:center;font-size:4.5rem;">🧵</div><button class="product-wishlist">♡</button></div><div class="product-info"><div class="product-brand">Weavecraft</div><div class="product-name">Handloom Cotton Printed Saree Madhubani</div><div class="product-rating"><span class="star-fill">★★★★★</span><span class="rating-count">(912)</span></div><div class="product-price-row"><span class="product-price">₹549</span><span class="product-price-og">₹1,799</span><span class="product-discount">69% off</span></div><div class="free-delivery">✓ Free Delivery</div></div></div></a></div>
+      </div>
+
+      <!-- Pagination -->
+      <div class="d-flex justify-content-center mt-5">
+        <nav>
+          <ul class="pagination" style="gap:4px;">
+            <li class="page-item disabled"><a class="page-link" href="#" style="border-radius:8px;">‹ Prev</a></li>
+            <li class="page-item active"><a class="page-link" href="#" style="border-radius:8px;background:var(--primary);border-color:var(--primary);">1</a></li>
+            <li class="page-item"><a class="page-link" href="#" style="border-radius:8px;">2</a></li>
+            <li class="page-item"><a class="page-link" href="#" style="border-radius:8px;">3</a></li>
+            <li class="page-item"><a class="page-link" href="#" style="border-radius:8px;">4</a></li>
+            <li class="page-item"><a class="page-link" href="#" style="border-radius:8px;">5</a></li>
+            <li class="page-item"><span class="page-link" style="border-radius:8px;border:none;">...</span></li>
+            <li class="page-item"><a class="page-link" href="#" style="border-radius:8px;">48</a></li>
+            <li class="page-item"><a class="page-link" href="#" style="border-radius:8px;">Next ›</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="vastraa-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-12 col-md-4 col-lg-3"><div class="footer-logo">Vastraa™</div><p class="footer-tagline">India's most loved fashion destination.</p><div class="footer-social"><a href="#" class="social-btn">f</a><a href="#" class="social-btn">in</a><a href="#" class="social-btn">tw</a><a href="#" class="social-btn">ig</a></div></div>
+      <div class="col-6 col-md-2"><div class="footer-heading">Shop</div><ul class="footer-links"><li><a href="shop.html">Women</a></li><li><a href="shop.html">Men</a></li><li><a href="shop.html">Kids</a></li><li><a href="shop.html">Accessories</a></li></ul></div>
+      <div class="col-6 col-md-2"><div class="footer-heading">Help</div><ul class="footer-links"><li><a href="help.html">Contact Us</a></li><li><a href="help.html">Track Order</a></li><li><a href="help.html">Returns</a></li><li><a href="help.html">FAQs</a></li></ul></div>
+      <div class="col-6 col-md-2"><div class="footer-heading">Company</div><ul class="footer-links"><li><a href="#">About Us</a></li><li><a href="#">Careers</a></li><li><a href="#">Sell on Vastraa</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><div>© 2025 Vastraa Fashion Pvt. Ltd.</div><div class="payment-icons"><span class="payment-chip">UPI</span><span class="payment-chip">VISA</span><span class="payment-chip">MC</span><span class="payment-chip">COD</span></div></div>
+  </div>
+</footer>
+</body>
+</html>

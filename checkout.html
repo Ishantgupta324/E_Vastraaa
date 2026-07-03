@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout — Vastraa Fashion</title>
+  <link rel="stylesheet" href="bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="top-bar">🔒 Secure Checkout &nbsp;|&nbsp; 100% Safe Payments &nbsp;|&nbsp; Free Delivery on this Order ✓</div>
+
+<nav class="vastraa-navbar">
+  <div class="container-fluid px-4">
+    <div class="d-flex align-items-center w-100 gap-3">
+      <a href="index.html" class="navbar-logo">Vastraa<span>™</span></a>
+      <div class="ms-auto d-flex align-items-center gap-3">
+        <span style="font-size:.82rem;color:var(--grey);">🔒 Secure Checkout</span>
+        <a href="cart.html" style="font-size:.85rem;color:var(--primary);font-weight:600;text-decoration:none;">← Back to Cart</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="container py-4">
+
+  <!-- Step Indicator -->
+  <div class="checkout-steps mb-4">
+    <div class="step-item done">
+      <div class="step-circle">✓</div>
+      <div class="step-label">Cart</div>
+    </div>
+    <div class="step-item active">
+      <div class="step-circle">2</div>
+      <div class="step-label">Address</div>
+    </div>
+    <div class="step-item">
+      <div class="step-circle">3</div>
+      <div class="step-label">Payment</div>
+    </div>
+    <div class="step-item">
+      <div class="step-circle">4</div>
+      <div class="step-label">Confirm</div>
+    </div>
+  </div>
+
+  <div class="row g-4">
+
+    <!-- Left: Form -->
+    <div class="col-12 col-lg-7">
+
+      <!-- Delivery Address -->
+      <div class="checkout-section">
+        <div class="checkout-section-title">📍 Delivery Address</div>
+
+        <!-- Saved Addresses -->
+        <div style="margin-bottom:20px;">
+          <div style="font-size:.85rem;font-weight:600;color:var(--grey);margin-bottom:12px;">Saved Addresses</div>
+          <div style="display:flex;flex-direction:column;gap:10px;">
+            <label style="display:flex;gap:14px;padding:16px;border:2px solid var(--primary);border-radius:var(--radius-sm);cursor:pointer;background:rgba(155,27,110,.02);">
+              <input type="radio" name="address" checked style="margin-top:3px;accent-color:var(--primary);">
+              <div style="flex:1;">
+                <div style="display:flex;align-items:center;gap:8px;margin-bottom:4px;">
+                  <span style="font-weight:700;font-size:.9rem;color:var(--charcoal);">Priya Sharma</span>
+                  <span style="background:var(--primary);color:#fff;font-size:.65rem;font-weight:700;padding:2px 8px;border-radius:50px;">HOME</span>
+                </div>
+                <div style="font-size:.83rem;color:var(--grey);line-height:1.5;">42, Lotus Garden Society, Near Mall Road,<br>Andheri West, Mumbai – 400058, Maharashtra</div>
+                <div style="font-size:.83rem;color:var(--grey);margin-top:4px;">📞 +91 98765 43210</div>
+              </div>
+              <button type="button" style="background:none;border:none;color:var(--primary);font-size:.78rem;font-weight:600;cursor:pointer;white-space:nowrap;align-self:flex-start;">Edit</button>
+            </label>
+            <label style="display:flex;gap:14px;padding:16px;border:1.5px solid var(--grey-light);border-radius:var(--radius-sm);cursor:pointer;">
+              <input type="radio" name="address" style="margin-top:3px;accent-color:var(--primary);">
+              <div style="flex:1;">
+                <div style="display:flex;align-items:center;gap:8px;margin-bottom:4px;">
+                  <span style="font-weight:700;font-size:.9rem;color:var(--charcoal);">Priya Sharma</span>
+                  <span style="background:var(--coral);color:#fff;font-size:.65rem;font-weight:700;padding:2px 8px;border-radius:50px;">WORK</span>
+                </div>
+                <div style="font-size:.83rem;color:var(--grey);line-height:1.5;">TechPark, Tower B, 5th Floor,<br>Bandra Kurla Complex, Mumbai – 400051</div>
+                <div style="font-size:.83rem;color:var(--grey);margin-top:4px;">📞 +91 98765 43210</div>
+              </div>
+              <button type="button" style="background:none;border:none;color:var(--primary);font-size:.78rem;font-weight:600;cursor:pointer;white-space:nowrap;align-self:flex-start;">Edit</button>
+            </label>
+          </div>
+        </div>
+
+        <!-- Add New Address -->
+        <details style="border:1.5px dashed var(--grey-light);border-radius:var(--radius-sm);overflow:hidden;">
+          <summary style="padding:14px 18px;cursor:pointer;font-size:.88rem;font-weight:700;color:var(--primary);list-style:none;display:flex;align-items:center;gap:8px;">
+            <span style="font-size:1.2rem;">+</span> Add New Address
+          </summary>
+          <div style="padding:0 18px 18px;border-top:1px solid var(--grey-light);">
+            <div class="row g-3 mt-1">
+              <div class="col-6">
+                <label class="form-label" style="font-size:.82rem;font-weight:600;">Full Name</label>
+                <input type="text" class="form-control" placeholder="Full Name" style="font-size:.88rem;border-radius:8px;">
+              </div>
+              <div class="col-6">
+                <label class="form-label" style="font-size:.82rem;font-weight:600;">Mobile Number</label>
+                <input type="tel" class="form-control" placeholder="10-digit mobile" maxlength="10" style="font-size:.88rem;border-radius:8px;">
+              </div>
+              <div class="col-12">
+                <label class="form-label" style="font-size:.82rem;font-weight:600;">Flat, House No., Building</label>
+                <input type="text" class="form-control" placeholder="e.g. 42, Lotus Garden Society" style="font-size:.88rem;border-radius:8px;">
+              </div>
+              <div class="col-12">
+                <label class="form-label" style="font-size:.82rem;font-weight:600;">Area, Street, Sector</label>
+                <input type="text" class="form-control" placeholder="e.g. Near Mall Road, Andheri West" style="font-size:.88rem;border-radius:8px;">
+              </div>
+              <div class="col-4">
+                <label class="form-label" style="font-size:.82rem;font-weight:600;">Pincode</label>
+                <input type="tel" class="form-control" placeholder="400058" maxlength="6" style="font-size:.88rem;border-radius:8px;">
+              </div>
+              <div class="col-4">
+                <label class="form-label" style="font-size:.82rem;font-weight:600;">City</label>
+                <input type="text" class="form-control" placeholder="Mumbai" style="font-size:.88rem;border-radius:8px;">
+              </div>
+              <div class="col-4">
+                <label class="form-label" style="font-size:.82rem;font-weight:600;">State</label>
+                <select class="form-select" style="font-size:.88rem;border-radius:8px;">
+                  <option>Maharashtra</option>
+                  <option>Delhi</option>
+                  <option>Karnataka</option>
+                  <option>Tamil Nadu</option>
+                  <option>Gujarat</option>
+                  <option>Rajasthan</option>
+                  <option>West Bengal</option>
+                  <option>Uttar Pradesh</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="form-label" style="font-size:.82rem;font-weight:600;">Address Type</label>
+                <div class="d-flex gap-3">
+                  <div class="form-check"><input class="form-check-input" type="radio" name="addrType" id="home" checked><label class="form-check-label" for="home" style="font-size:.85rem;">Home</label></div>
+                  <div class="form-check"><input class="form-check-input" type="radio" name="addrType" id="work"><label class="form-check-label" for="work" style="font-size:.85rem;">Work</label></div>
+                  <div class="form-check"><input class="form-check-input" type="radio" name="addrType" id="other2"><label class="form-check-label" for="other2" style="font-size:.85rem;">Other</label></div>
+                </div>
+              </div>
+              <div class="col-12">
+                <button type="button" class="btn-primary-vastraa" style="font-size:.88rem;padding:10px 24px;">Save Address</button>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <!-- Payment Method — NO sensitive fields, only selection UI -->
+      <div class="checkout-section">
+        <div class="checkout-section-title">💳 Select Payment Method</div>
+        <p style="font-size:.82rem;color:var(--grey);margin-bottom:16px;">Choose how you'd like to pay. You will complete payment securely on the next step.</p>
+
+        <!-- UPI -->
+        <div class="payment-option selected">
+          <input type="radio" name="payment" id="upi" checked style="accent-color:var(--primary);margin-top:4px;">
+          <div class="payment-icon">📱</div>
+          <div style="flex:1;">
+            <div class="payment-title">UPI Payment</div>
+            <div class="payment-sub">GPay, PhonePe, Paytm, BHIM, or any UPI app</div>
+            <div style="display:flex;gap:10px;margin-top:10px;flex-wrap:wrap;">
+              <div style="background:var(--cream-dark);border-radius:8px;padding:6px 12px;font-size:.75rem;font-weight:700;">📱 GPay</div>
+              <div style="background:var(--cream-dark);border-radius:8px;padding:6px 12px;font-size:.75rem;font-weight:700;">💜 PhonePe</div>
+              <div style="background:var(--cream-dark);border-radius:8px;padding:6px 12px;font-size:.75rem;font-weight:700;">🔵 Paytm</div>
+              <div style="background:var(--cream-dark);border-radius:8px;padding:6px 12px;font-size:.75rem;font-weight:700;">🇮🇳 BHIM</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Net Banking -->
+        <div class="payment-option">
+          <input type="radio" name="payment" id="netbanking" style="accent-color:var(--primary);margin-top:4px;">
+          <div class="payment-icon">🏦</div>
+          <div style="flex:1;">
+            <div class="payment-title">Net Banking</div>
+            <div class="payment-sub">All major Indian banks supported</div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;">
+              <div style="border:1.5px solid var(--grey-light);border-radius:6px;padding:6px 12px;font-size:.75rem;font-weight:700;">SBI</div>
+              <div style="border:1.5px solid var(--grey-light);border-radius:6px;padding:6px 12px;font-size:.75rem;font-weight:700;">HDFC</div>
+              <div style="border:1.5px solid var(--grey-light);border-radius:6px;padding:6px 12px;font-size:.75rem;font-weight:700;">ICICI</div>
+              <div style="border:1.5px solid var(--grey-light);border-radius:6px;padding:6px 12px;font-size:.75rem;font-weight:700;">Axis</div>
+              <div style="border:1.5px solid var(--grey-light);border-radius:6px;padding:6px 12px;font-size:.75rem;font-weight:700;color:var(--primary);">+ More</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Debit / Credit Card — only selector, NO card number fields -->
+        <div class="payment-option">
+          <input type="radio" name="payment" id="card" style="accent-color:var(--primary);margin-top:4px;">
+          <div class="payment-icon">💳</div>
+          <div style="flex:1;">
+            <div class="payment-title">Debit / Credit Card</div>
+            <div class="payment-sub">Visa, Mastercard, RuPay — enter details on secure payment page</div>
+            <div style="display:flex;gap:8px;margin-top:8px;">
+              <div style="background:var(--cream-dark);border-radius:6px;padding:4px 10px;font-size:.72rem;font-weight:700;">VISA</div>
+              <div style="background:var(--cream-dark);border-radius:6px;padding:4px 10px;font-size:.72rem;font-weight:700;">MC</div>
+              <div style="background:var(--cream-dark);border-radius:6px;padding:4px 10px;font-size:.72rem;font-weight:700;">RuPay</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- EMI -->
+        <div class="payment-option">
+          <input type="radio" name="payment" id="emi" style="accent-color:var(--primary);margin-top:4px;">
+          <div class="payment-icon">📅</div>
+          <div style="flex:1;">
+            <div class="payment-title">EMI <span style="background:var(--success);color:#fff;font-size:.65rem;font-weight:700;padding:2px 8px;border-radius:50px;margin-left:6px;">NO COST</span></div>
+            <div class="payment-sub">Starting ₹291/month · 3, 6, 9, 12 month options available</div>
+          </div>
+        </div>
+
+        <!-- COD -->
+        <div class="payment-option">
+          <input type="radio" name="payment" id="cod" style="accent-color:var(--primary);margin-top:4px;">
+          <div class="payment-icon">💵</div>
+          <div style="flex:1;">
+            <div class="payment-title">Cash on Delivery</div>
+            <div class="payment-sub">Pay cash when your order arrives. ₹25 COD handling fee.</div>
+          </div>
+        </div>
+
+        <!-- Wallet -->
+        <div class="payment-option">
+          <input type="radio" name="payment" id="wallet" style="accent-color:var(--primary);margin-top:4px;">
+          <div class="payment-icon">👝</div>
+          <div style="flex:1;">
+            <div class="payment-title">Vastraa Wallet <span style="background:var(--primary);color:#fff;font-size:.65rem;font-weight:700;padding:2px 8px;border-radius:50px;margin-left:6px;">₹240 available</span></div>
+            <div class="payment-sub">Use wallet balance. Remaining ₹1,507 via another method.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Coupon -->
+      <div class="checkout-section">
+        <div class="checkout-section-title">🏷️ Apply Coupon</div>
+        <div class="coupon-row">
+          <input type="text" placeholder="Enter promo code" style="outline:none;">
+          <button type="button">Apply</button>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;">
+          <div style="border:1.5px dashed var(--primary);border-radius:8px;padding:8px 14px;cursor:pointer;">
+            <div style="font-size:.75rem;font-weight:700;color:var(--primary);">VASTRAA50</div>
+            <div style="font-size:.7rem;color:var(--grey);">50% off first order</div>
+          </div>
+          <div style="border:1.5px dashed var(--coral);border-radius:8px;padding:8px 14px;cursor:pointer;">
+            <div style="font-size:.75rem;font-weight:700;color:var(--coral);">SAVE100</div>
+            <div style="font-size:.7rem;color:var(--grey);">₹100 off on ₹500+</div>
+          </div>
+          <div style="border:1.5px dashed #2ECC71;border-radius:8px;padding:8px 14px;cursor:pointer;">
+            <div style="font-size:.75rem;font-weight:700;color:#2ECC71;">FREESHIP</div>
+            <div style="font-size:.7rem;color:var(--grey);">Free delivery</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="d-flex gap-3 flex-wrap">
+        <a href="cart.html" class="btn-outline-vastraa">← Back to Cart</a>
+        <button type="button" class="btn-primary-vastraa" style="flex:1;padding:14px;font-size:1rem;border-radius:12px;text-align:center;min-width:200px;border:none;">
+          🔒 Place Order — ₹1,747
+        </button>
+      </div>
+      <div style="font-size:.75rem;color:var(--grey);margin-top:10px;text-align:center;">
+        By placing your order, you agree to our <a href="#" style="color:var(--primary);text-decoration:none;">Terms of Use</a> and <a href="#" style="color:var(--primary);text-decoration:none;">Privacy Policy</a>
+      </div>
+    </div>
+
+    <!-- Right: Order Summary -->
+    <div class="col-12 col-lg-5">
+      <div class="order-summary-card">
+        <h5 style="font-size:1rem;font-weight:800;margin-bottom:20px;padding-bottom:12px;border-bottom:1px solid var(--grey-light);">Order Summary (3 items)</h5>
+
+        <div style="display:flex;flex-direction:column;gap:14px;margin-bottom:16px;">
+          <div style="display:flex;gap:12px;align-items:flex-start;">
+            <div style="width:54px;height:66px;background:linear-gradient(135deg,#F9E4EE,#F0C4D8);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:2rem;flex-shrink:0;">🥻</div>
+            <div style="flex:1;">
+              <div style="font-size:.82rem;font-weight:600;color:var(--charcoal);line-height:1.3;">Banarasi Silk Saree Golden Zari</div>
+              <div style="font-size:.75rem;color:var(--grey);">Maroon · 5.5m · Qty: 1</div>
+              <div style="font-size:.88rem;font-weight:700;color:var(--charcoal);margin-top:2px;">₹899</div>
+            </div>
+          </div>
+          <div style="display:flex;gap:12px;align-items:flex-start;">
+            <div style="width:54px;height:66px;background:linear-gradient(135deg,#E4EEF9,#C4D8F0);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:2rem;flex-shrink:0;">👗</div>
+            <div style="flex:1;">
+              <div style="font-size:.82rem;font-weight:600;color:var(--charcoal);line-height:1.3;">Anarkali Kurti with Palazzo Set</div>
+              <div style="font-size:.75rem;color:var(--grey);">Blue · M · Qty: 2</div>
+              <div style="font-size:.88rem;font-weight:700;color:var(--charcoal);margin-top:2px;">₹898</div>
+            </div>
+          </div>
+          <div style="display:flex;gap:12px;align-items:flex-start;">
+            <div style="width:54px;height:66px;background:linear-gradient(135deg,#F9EAE4,#F0D4C4);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:2rem;flex-shrink:0;">💍</div>
+            <div style="flex:1;">
+              <div style="font-size:.82rem;font-weight:600;color:var(--charcoal);line-height:1.3;">Kundan Oxidized Silver Jewellery Set</div>
+              <div style="font-size:.75rem;color:var(--grey);">Necklace + Earrings · Qty: 1</div>
+              <div style="font-size:.88rem;font-weight:700;color:var(--charcoal);margin-top:2px;">₹349</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="border-top:1px solid var(--grey-light);padding-top:14px;">
+          <div class="order-row"><span style="color:var(--grey);">MRP Total</span><span>₹6,496</span></div>
+          <div class="order-row"><span style="color:var(--grey);">Discount</span><span style="color:var(--success);">− ₹4,749</span></div>
+          <div class="order-row"><span style="color:var(--grey);">Delivery</span><span style="color:var(--success);">FREE</span></div>
+          <div class="order-row"><span style="color:var(--grey);">Platform Fee</span><span style="color:var(--success);">FREE</span></div>
+          <div style="border-top:2px solid var(--charcoal);margin-top:8px;padding-top:12px;display:flex;justify-content:space-between;align-items:center;">
+            <span style="font-size:1rem;font-weight:800;">Total Amount</span>
+            <span style="font-size:1.2rem;font-weight:900;color:var(--primary);">₹1,747</span>
+          </div>
+          <div style="font-size:.78rem;color:var(--success);font-weight:700;text-align:right;margin-top:6px;">🎉 You save ₹4,749 on this order!</div>
+        </div>
+
+        <div style="background:rgba(46,204,113,.07);border:1px solid rgba(46,204,113,.2);border-radius:10px;padding:14px;margin-top:16px;">
+          <div style="display:flex;gap:10px;align-items:flex-start;">
+            <span style="font-size:1.3rem;">🚚</span>
+            <div>
+              <div style="font-size:.85rem;font-weight:700;color:var(--charcoal);">Estimated Delivery</div>
+              <div style="font-size:.82rem;color:var(--success);font-weight:600;">Tomorrow, by 8 PM</div>
+              <div style="font-size:.75rem;color:var(--grey);">To: Andheri West, Mumbai 400058</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:8px;margin-top:16px;padding-top:16px;border-top:1px solid var(--grey-light);">
+          <div style="display:flex;gap:8px;align-items:center;font-size:.78rem;color:var(--grey);"><span>🔒</span> 100% secure, encrypted payment</div>
+          <div style="display:flex;gap:8px;align-items:center;font-size:.78rem;color:var(--grey);"><span>🔄</span> Easy 7-day returns &amp; exchanges</div>
+          <div style="display:flex;gap:8px;align-items:center;font-size:.78rem;color:var(--grey);"><span>✅</span> 100% authentic products guaranteed</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="vastraa-footer mt-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-12 col-md-4"><div class="footer-logo">Vastraa™</div><p class="footer-tagline">India's most loved fashion destination.</p></div>
+      <div class="col-6 col-md-2"><div class="footer-heading">Help</div><ul class="footer-links"><li><a href="help.html">Contact Us</a></li><li><a href="help.html">Returns</a></li><li><a href="help.html">FAQs</a></li></ul></div>
+      <div class="col-6 col-md-2"><div class="footer-heading">Legal</div><ul class="footer-links"><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms of Use</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><div>© 2025 Vastraa Fashion Pvt. Ltd.</div><div class="payment-icons"><span class="payment-chip">UPI</span><span class="payment-chip">VISA</span><span class="payment-chip">MC</span><span class="payment-chip">NET</span><span class="payment-chip">COD</span></div></div>
+  </div>
+</footer>
+</body>
+</html>
